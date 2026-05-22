@@ -1,95 +1,134 @@
-# Master Edit PDF - All-in-One Full-Stack PDF Workspacegit 
+# Master Edit PDF — All-in-One Full-Stack PDF Workspace
 
-NexusPDF adalah aplikasi web modern, berkinerja tinggi, dan serba guna untuk melakukan manipulasi dokumen PDF secara lengkap. Aplikasi ini mencakup fitur penggabungan (merge), kompresi (compress), pemisahan (split), penghapusan halaman, rotasi, penyuntingan visual penuh (full-featured canvas editor), hingga ekstraksi teks otomatis berbasis kecerdasan buatan (OCR - Optical Character Recognition) secara dinamis.
+Master Edit PDF is a modern, high-performance, and feature-rich web application designed for complete PDF document management and editing.
 
-Fitur
-1. PDF Editor Visual (Rich Canvas Editor):
-   - Menambahkan kotak teks, coretan kuas beralur mulus (pencil tool), aneka bentuk geometris (persegi, lingkaran, segitiga, garis), hingga gambar eksternal di atas halaman PDF.
-   - Dilengkapi fungsi penyesuaian warna (eyedropper/color picker) dan tebal garis.
-   - Undo & Redo State History yang diisolasi per halaman untuk kebebasan berkreasi tanpa batas.
-   
-2. AI-Powered OCR (Optical Character Recognition):
-   - Terintegrasi dengan mesin Tesseract.js untuk memindai dokumen hasil scan secara dinamis langsung dari browser.
-   - Invisible Text Layer Selection: Menghasilkan lapisan teks transparan yang presisi di atas rendering halaman asli, memungkinkan teks dari PDF gambar/hasil scan untuk bisa diblok, dipilih (selected), dan disalin (copied) secara langsung tanpa merusak tampilan visual dokumen asli.
+The platform provides powerful tools including PDF merge, compression, split, page deletion, rotation, a full-featured visual canvas editor, and dynamic AI-powered OCR (Optical Character Recognition).
 
-3. Responsive Side-Panel Tools Drawer:
-   - Panel menu instruksi dan alat penyuntingan yang fleksibel serta adaptif.
-   - Collapsible/Expandable Sidebar: Sidebar perkakas dapat diciutkan atau ditutup penuh dengan transisi animasi halus untuk memperluas area visualisasi pratinjau (preview PDF) yang sangat berguna bagi perangkat berlayar kecil ataupun pengerjaan dokumen berkepadatan tinggi.
+---
 
-4. Operasi Dokumen Handal (All-in-One Tools):
-   - Rotate: Memutar balik orientasi halaman tertentu.
-   - Merge: Menggabungkan rentetan file PDF terpisah menjadi satu dokumen padu.
-   - Compress: Menyusutkan ukuran dokumen dengan optimalisasi dpi (tersedia tingkat Extreme, Recommended, dan High Quality).
-   - Delete: Memotong atau melompati halaman-halaman usang dalam sekejap.
-   - Split: Membaca dokumen tebal dan memecahkannya menjadi bagian yang terpisah.
+# Features
 
-Panduan Instalasi & Menjalankan Aplikasi Secara Lokal
+## 1. Visual PDF Editor (Canvas Editor)
 
-Ikuti petunjuk langkah demi langkah berikut untuk memasang dan menjalankan NexusPDF di komputer lokal Anda:
+- Add text, freehand drawings with a smooth pencil tool, geometric shapes such as rectangles, circles, triangles, and lines directly on top of PDF pages.
+- Supports image insertion, color customization, color picker tools, and adjustable stroke thickness.
+- Includes per-page Undo & Redo history for a more flexible and secure editing workflow.
 
-1. Prasyarat Sistem (Prerequisites)
-Pastikan sistem operasi Anda sudah terpasang perkakas pengembangan esensial:
-- Node.js (Sangat disarankan Versi 18.x atau 20.x LTS ke atas).
-- npm (Manajer paket Node, secara bawaan terinstal bersama Node.js).
-- Perangkat penjelajah modern (Google Chrome, Mozilla Firefox, Safari, atau Microsoft Edge versi terbaru).
+---
 
-2. Dapatkan Kode Sumber (Clone/Download)
-Klona repositori git ini dengan mengetikkan perintah berikut pada terminal atau Command Prompt Anda:
+## 2. AI-Powered OCR (Optical Character Recognition)
+
+- Powered by Tesseract.js to recognize and extract text from scanned PDF documents directly in the browser without requiring additional software installation.
+- Supports Invisible Text Layer technology, allowing scanned-image PDFs to have selectable, searchable, and copyable text while preserving the original document appearance.
+
+---
+
+## 3. Responsive Side Tools Panel
+
+- Flexible and responsive tools panel optimized for multiple screen sizes and devices.
+- Collapsible and expandable sidebar with smooth transitions to maximize PDF preview workspace during editing sessions.
+
+---
+
+## 4. All-in-One PDF Tools
+
+- Rotate: Quickly rotate PDF pages.
+- Merge: Combine multiple PDF files into a single document.
+- Compress: Reduce PDF file size with Extreme, Recommended, and High Quality compression modes.
+- Delete: Instantly remove selected pages.
+- Split: Separate large PDF documents into smaller individual files.
+
+---
+
+# Installation & Local Development Guide
+
+Follow the steps below to run Master Edit PDF locally on your machine.
+
+---
+
+## 1. System Requirements
+
+Make sure the following tools are installed:
+
+- Node.js (Recommended: v18.x or v20.x LTS and above)
+- npm (included with Node.js)
+- Modern web browser such as Google Chrome, Mozilla Firefox, Safari, or Microsoft Edge
+
+---
+
+## 2. Clone or Download the Repository
+
+Clone the repository using Git:
+
 ```bash
-git clone <url-repository-github-anda>
+git clone <your-github-repository-url>
 cd react-example
 ```
-Atau, jika Anda mengunduh file kompresi `.zip`, silakan mengekstrak file tersebut ke dalam folder lokal, lalu buka direktori hasil ekstrak tersebut lewat terminal Anda.
 
-3. Menginstal Seluruh Dependensi Lengkap
-Di dalam direktori utama proyek, jalankan perintah ini untuk memasang semua modul pustaka frontend & backend yang dideklarasikan pada file `package.json`:
+Alternatively, you may download the `.zip` archive, extract it locally, and open the extracted folder in your terminal.
+
+---
+
+## 3. Install Dependencies
+
+Inside the project root directory, run:
+
 ```bash
 npm install
 ```
-Proses ini akan membuat folder `node_modules` baru berisi konfigurasi React, Vite, Tailwind CSS, pdf-lib, tesseract.js, dan komponen dependensi lainnya.
 
-4. Menjalankan Server Pengembangan (Development Mode)
-Untuk memulai server pengembangan lokal dengan fitur autoreload instan:
+This command installs all frontend and backend dependencies defined in `package.json`, including React, Vite, Tailwind CSS, pdf-lib, Tesseract.js, and other required modules.
+
+---
+
+## 4. Run Development Server
+
+Start the local development server with hot reload support:
+
 ```bash
 npm run dev
 ```
-Setelah server aktif, terminal Anda akan menunjukkan tautan lokal. Buka browser kesayangan Anda dan akses ke:
-👉 [http://localhost:3000](http://localhost:3000)
 
-Kini Anda dapat mengujicoba seluruh fitur penyuntingan PDF, OCR, rotasi, penggabungan, dan kompresi secara langsung.
+Once the server is running, open your browser and visit:
 
-5. Membangun untuk Lingkungan Produksi (Production Build & Start)
-Untuk menguji performa maksimal aplikasi dan menghasilkan bundel kode yang paling optimal (terkompresi dan diperkecil ukurannya):
+```text
+http://localhost:3000
+```
 
-Pertama, bangun dan kompilasi modul frontend serta backend ke folder `/dist`:
+You can now test all PDF editing, OCR, rotation, merge, split, and compression features locally.
+
+---
+
+## 5. Production Build & Start
+
+To generate an optimized production build:
+
 ```bash
 npm run build
 ```
 
-Kedua, jalankan server produksi mandiri (standalone server) dengan perintah:
+After the build process is complete, start the production server:
+
 ```bash
 npm run start
 ```
-Aplikasi versi produksi siap melayani Anda di port `3000` dengan efisiensi tinggi dan waktu muat yang jauh lebih cepat.
+
+The production version will run on port `3000` with improved performance and optimized asset delivery.
 
 ---
 
-## 📂 Struktur Folder Proyek Utama
-
-Struktur modul dikemas modular demi menjaga kemudahan pemeliharaan kode (maintainability):
+# Project Structure
 
 ```text
 ├── src/
 │   ├── components/
-│   │   ├── PdfWorkspace.tsx     # Workspace Editor Canvas & Logika Utama Canvas Fabric.js
-│   │   └── ErrorBoundary.tsx    # Komponen pengaman crash UI
-│   ├── App.tsx                  # Landing page & penentu pilihan mode operasi (Rotate, Merge, dsb.)
-│   ├── index.css                # Konfigurasi Tailwind CSS v4 & custom font styling
-│   ├── main.tsx                 # Entry point inisialisasi React Frontend
-│   └── types.ts                 # Deklarasi antarmuka/tipe data TypeScript global
-├── server.ts                    # Backend Server Express.js dengan Integrasi middleware Vite
-├── package.json                 # Konfigurasi skrip eksekusi dan dependensi modul
-└── README.md                    # Dokumentasi lengkap sistem
+│   │   ├── PdfWorkspace.tsx     # Main PDF canvas workspace and Fabric.js editor logic
+│   │   └── ErrorBoundary.tsx    # UI crash protection component
+│   ├── App.tsx                  # Landing page and operation mode selector
+│   ├── index.css                # Tailwind CSS v4 configuration and custom styling
+│   ├── main.tsx                 # React frontend entry point
+│   └── types.ts                 # Global TypeScript interfaces and type definitions
+├── server.ts                    # Express.js backend server with Vite middleware integration
+├── package.json                 # Project scripts and dependency configuration
+└── README.md                    # Full project documentation
 ```
-# Master-Edit-PDF
-Edit PDF Tools
